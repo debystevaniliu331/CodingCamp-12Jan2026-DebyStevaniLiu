@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portofolio</title>
+
+    <!-- CSS External -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="font-sans text-gray-800">
+
+    <!-- HEADER -->
+    <header class="flex justify-between items-center p-6">
+        <a href="#about" class="flex items-center">
+            <img src="assets/images/logo.jpeg"
+                alt="Foto Profile"
+                class="h-14 w-14 rounded-full object-cover">
+        </a>
+
+             <!-- Navigation -->
+        <nav class="flex gap-6">
+            <a href="#about"
+            class="relative pb-1 text-gray-700 hover:after:w-full after:absolute after:left-0 after:-bottom-1 after:h-[2px] after:w-0 after:bg-gray-800 after:transition-all">
+                About Me
+            </a>
+            <a href="#experience"
+            class="relative pb-1 text-gray-700 hover:after:w-full after:absolute after:left-0 after:-bottom-1 after:h-[2px] after:w-0 after:bg-gray-800 after:transition-all">
+                Experience
+            </a>
+            <a href="#project"
+            class="relative pb-1 text-gray-700 hover:after:w-full after:absolute after:left-0 after:-bottom-1 after:h-[2px] after:w-0 after:bg-gray-800 after:transition-all">
+                Project
+            </a>
+            <a href="#contact"
+            class="relative pb-1 text-gray-700 hover:after:w-full after:absolute after:left-0 after:-bottom-1 after:h-[2px] after:w-0 after:bg-gray-800 after:transition-all">
+                Contact Me
+            </a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- HERO SECTION -->
+        <section id="home" class="text-center py-16">
+            <h2 class="text-5xl font-bold">
+                My <br> Portofolio
+            </h2>
+        </section>
+
+        <!-- CONTENT SECTION -->
+        <section class="grid grid-cols-1 mt-10 gap-10 px-10">
+
+            <!-- DATA -->
+            <article class="flex items-center gap-4">
+                <a href="#about" class="block ml-50 w-[500px]">
+                    <div class="rounded-xl overflow-hidden">
+                        <img 
+                            src="assets/images/logo1.jpeg"
+                            alt="Foto Profile"
+                            class="w-full h-[500px] object-cover"
+                        >
+                    </div>
+                </a>
+                <figcaption class="max-w-lg pl-8 ml-4">
+                <p class="text-sm text-gray-600 text-center">
+                    Final-year Computer Science student with strong skills in web design, UI/UX design, 
+                    and software engineering. Highly motivated to work part-time in the fields of UI/UX Design and Software Engineering. 
+                    Experienced in website design and has completed several UI/UX-related projects using Dart, JavaScript, HTML, and CSS.
+                    Familiar with modern frameworks and tools such as Nuxt.js and Tailwind CSS to develop responsive and 
+                    user-centered interfaces.
+                </p>
+            </figcaption>
+            </article>
+            <figcaption>
+                <p class="font-semibold text-4xl ml-80">Deby Stevani Liu</p>
+                <p class="text-sm text-gray-600 px-4 mt-2 ml-83">
+                    IT Student at Esa Unggul University
+                </p>
+            </figcaption>
+        
+
+        <!-- EXPERIENCE SECTION -->
+        <section id="experience" class="bg-gray-100 py-16 mt-16">
+            <h2 class="text-center text-4xl font-bold mb-10">Experience</h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 px-10">
+                <article>
+                    <h4 class="font-semibold text-center text-2xl">Asistent Lecturer</h4>
+                     <a href="#about" class="flex-shrink-0">
+                        <img src="assets/images/logo2.jpeg"
+                        alt="Foto Profile"
+                        class="h-50 w-80 mx-auto mt-4 object-cover rounded-xl">
+                    </a>
+                    <p class="text-lg text-center text-blue font-bold mt-6">
+                        Esa Unggul University
+                    </p>
+                    <p class="text-sm text-center text-gray-600 mt-2">
+                        April 2025 - July 2025
+                    </p>
+                    <p class="text-sm text-center text-gray-600 mt-4">
+                        Guiding students in understanding user needs analysis through relevant materials and case studies, 
+                        assisting in the creation of system design documents such as Use Case Diagrams, Activity Diagrams, 
+                        ERDs, and DFDs, providing technical support for design tools (e.g., draw.io, Lucidchart, Visual Paradigm), 
+                        facilitating discussions and giving feedback on students’ information system designs, 
+                        practicing system development using HTML, CSS, PHP, and databases, 
+                        and supporting the lecturer in preparing practical materials, exercises, and students’ final reports.
+                    </p>
+                </article>
+
+                <article>
+                    <h4 class="font-semibold text-center text-2xl">Sotware Engineering Intership</h4>
+                     <a href="#about" class="flex-shrink-0">
+                    <img src="assets/images/logo3.jpeg"
+                        alt="Foto Profile"
+                        class="h-50 w-80 mx-auto mt-4 object-cover rounded-xl">
+                    </a>
+                    <p class="text-lg text-center text-blue font-bold mt-6">
+                        Harian Kompas
+                    </p>
+                    <p class="text-sm text-center text-gray-600 mt-2">
+                        Maret 2025 - July 2025
+                    </p>
+                    <p class="text-sm text-center text-gray-600 mt-4">
+                        Developing the Kompas UI Library and 
+                        creating the Kompas.id application landing page for the app version.
+                    </p>
+                </article>
+
+                <article>
+                    <h4 class="font-semibold text-center text-2xl">Core Team</h4>
+                     <a href="#about" class="flex-shrink-0">
+                    <img src="assets/images/logo4.jpeg"
+                        alt="Foto Profile"
+                        class="h-50 w-180 mx-auto mt-4 object-cover rounded-xl">
+                    </a>
+                    <p class="text-lg text-center text-blue font-bold mt-6">
+                        Esa Unggul University
+                    </p>
+                    <p class="text-sm text-center text-gray-600 mt-2">
+                        October 2023 - October 2024
+                    </p>
+                    <p class="text-sm text-center text-gray-600 mt-4">
+                        help with social media design, such as poster design, photos, certificates, etc. 
+                        and editing video content.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <!-- PROJECT SECTION -->
+        <section id="project" class="py-16">
+            <h2 class="text-center text-4xl font-bold mb-10">Project</h2>
+
+            <div class="grid grid-cols-1 gap-8 px-10">
+                <article>
+                    <h4 class="font-semibold text-center text-2xl">Bite-Box Pizza Application</h4>
+                     <a href="#about" class="flex-shrink-0">
+                    <img src="assets/images/project.png"
+                        alt="Foto Profile"
+                        class="h-70 w-120 mx-auto mt-4 object-cover border rounded-xl">
+                    </a>
+                    <p class="text-lg text-center text-blue font-bold mt-6">
+                        Esa Unggul University
+                    </p>
+                    <p class="text-sm text-center text-gray-600 mt-2">
+                        November 2024 - january 2025
+                    </p>
+                    <p class="text-sm text-center text-gray-600 mt-4 max-w-3xl mx-auto">
+                        Developing a cross-platform mobile application using Flutter and Dart to facilitate ordering.
+                        Designing system requirements using Use Case Diagrams to identify the main features needed. 
+                        Creating Activity Diagrams to systematically illustrate the process flow within the application.  
+                        Implementing responsive and attractive UI/UX designs using Figma as a supporting tool. 
+                        Using Flutter as the Framework, Dart as the Programming Language, Supabase as the Database, and Visual Studio Code as the Supporting Tool. 
+                        Successfully completed the project on time.
+                    </p>
+                </article>
+            </div>
+
+        <!-- CONTACT SECTION -->
+        <section id="contact" class="py-20 flex w-full justify-center">
+            <aside class="bg-gray-100 p-8 rounded col-span-1 md:col-span-2">
+                <header>
+                    <h3 class="font-bold text-center text-4xl">Contact Me</h3>
+                    <p class="text-lg text-center text-gray-600 mt-2">
+                        Let's Connect!
+                    </p>
+                </header>
+                    <div class="flex flex-col gap-4">
+                        <!-- Email -->
+                        <a href="mailto:debystevaniliuu@gmail.com" 
+                        class="flex items-center gap-4 p-3 rounded hover:bg-gray-200 transition border rounded-xl mt-4">
+
+                            <img src="assets/images/logo_gmail.png" 
+                                alt="Email"
+                                class="w-12 h-12">
+
+                            <span class="text-lg text-gray-600">
+                                debystevaniliuu@gmail.com
+                            </span>
+                        </a>
+
+                        <!-- LinkedIn -->
+                        <a href="https://www.linkedin.com/in/deby-stevani-liu" 
+                        target="_blank"
+                        class="flex items-center gap-4 p-3 rounded hover:bg-gray-200 transition border rounded-xl">
+
+                            <img src="assets/images/logo_linkedin.jpeg" 
+                                alt="LinkedIn"
+                                class="w-12 h-12">
+
+                            <span class="text-lg text-gray-600">
+                                https://www.linkedin.com/in/deby-stevani-liu
+                            </span>
+                        </a>
+                    </div>
+                </section>
+            </aside>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="text-center p-4 bg-gray-200">
+        Deby Stevani Liu &#169; 2026
+    </footer>
+
+    <!-- JS -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>
